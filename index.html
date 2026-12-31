@@ -79,6 +79,7 @@
       parts.push(await r.text());
     }
     var html=parts.join('');
+    html=html.replace(/<title>[\s\S]*?<\/title>/i,'<title>Julio Israel Manzo Carvajal (WIKIMAN) | Artista, compositor y productor musical</title>');
     document.open(); document.write(html); document.close();
   }catch(e){
     document.getElementById('msg').textContent='No se pudo cargar la página. Recarga de nuevo.';
